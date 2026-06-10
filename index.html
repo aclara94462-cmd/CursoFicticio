@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos Anna</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- voltar p topo -->
+<button id="btnTopo" type="button" aria-label="Voltar ao topo">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="img/logo.png" alt="Logo" class="logo">
+            <span>Cursos Anna</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Alternar navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Início</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#cursos">Cursos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#professores">Professores</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contato">Contato</a>
+                </li>
+
+            </ul>
+
+            <button id="modoEscuro" class="btn btn-primary ms-lg-3" type="button" aria-label="Alternar modo escuro" title="Alternar modo escuro">
+                <i class="bi bi-moon-fill"></i>
+            </button>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- banner -->
+<section id="inicio" class="banner">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <h1>
+                    Aprenda Tecnologia e
+                    Transforme seu Futuro
+                </h1>
+
+                <p>
+                    Cursos completos para quem deseja ingressar na área
+                    de tecnologia e conquistar novas oportunidades.
+                </p>
+
+                <a href="#cursos" class="btn btn-banner">
+                    Explorar Cursos
+                </a>
+
+            </div>
+
+            <div class="col-lg-6 text-center">
+                <img src="img/banner.png" alt="Banner" class="img-fluid">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- destaques -->
+<section class="destaques">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-md-4">
+                <div class="destaque-card">
+                    <i class="bi bi-code-slash"></i>
+                    <h4>Aprendizado Prático</h4>
+                    <p>Projetos reais para desenvolver suas habilidades.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="destaque-card">
+                    <i class="bi bi-award-fill"></i>
+                    <h4>Certificação</h4>
+                    <p>Comprove seus conhecimentos com certificados.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="destaque-card">
+                    <i class="bi bi-briefcase-fill"></i>
+                    <h4>Mercado de Trabalho</h4>
+                    <p>Prepare-se para as profissões do futuro.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- cursos -->
+<section id="cursos" class="py-5">
+
+    <div class="container">
+
+        <h2 class="text-center mb-4">Nossos Cursos</h2>
+
+        <p id="contador" class="text-center fw-bold"></p>
+
+        <!-- pesquisa -->
+        <div class="row justify-content-center mb-5">
+
+            <div class="col-md-6">
+                <input
+                    type="text"
+                    id="pesquisa"
+                    class="form-control"
+                    placeholder="Pesquisar curso..."
+                >
+            </div>
+
+        </div>
+
+        <div class="row" id="listaCursos">
+
+            <!-- web -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4 curso">
+
+                <div class="card h-100">
+
+                    <img src="img/web.jpg" class="card-img-top" alt="Web">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Desenvolvimento Web
+                        </h5>
+
+                        <p class="card-text">
+                            HTML, CSS, Bootstrap, JavaScript e projetos completos.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Saiba Mais
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- banco -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4 curso">
+
+                <div class="card h-100">
+
+                    <img src="img/banco.jpg" class="card-img-top" alt="Banco">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Banco de Dados
+                        </h5>
+
+                        <p class="card-text">
+                            Modelagem, SQL e administração de dados.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Saiba Mais
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- C# -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4 curso">
+
+                <div class="card h-100">
+
+                    <img src="img/csharp.jpg" class="card-img-top" alt="C#">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            C#
+                        </h5>
+
+                        <p class="card-text">
+                            Desenvolvimento desktop, web e APIs modernas.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Saiba Mais
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- JAVA -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4 curso">
+
+                <div class="card h-100">
+
+                    <img src="img/java.jpg" class="card-img-top" alt="Java">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Java
+                        </h5>
+
+                        <p class="card-text">
+                            Programação orientada a objetos e sistemas robustos.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Saiba Mais
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- IOT -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4 curso">
+
+                <div class="card h-100">
+
+                    <img src="img/iot.jpg" class="card-img-top" alt="IoT">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Internet das Coisas
+                        </h5>
+
+                        <p class="card-text">
+                            Sensores, automação e dispositivos inteligentes.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Saiba Mais
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- IA -->
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-4 curso">
+
+                <div class="card h-100">
+
+                    <img src="img/ia.jpg" class="card-img-top" alt="IA">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Inteligência Artificial
+                        </h5>
+
+                        <p class="card-text">
+                            Machine Learning, IA Generativa e automação.
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Saiba Mais
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- sobre -->
+<section class="sobre">
+
+    <div class="container text-center">
+
+        <button id="toggleInfo" class="btn btn-info mb-4">
+            Mostrar / Ocultar Conteúdo
+        </button>
+
+        <div id="conteudoExtra">
+
+            <h2>Sobre Cursos Anna</h2>
+
+            <p>
+                Nossa missão é preparar profissionais para os desafios
+                do mercado de tecnologia através de cursos modernos,
+                professores experientes e projetos práticos.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- professores -->
+<section id="professores" class="professores">
+
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Professores
+        </h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+
+                <div class="prof-card text-center">
+
+                    <img src="img/prof1.jpg" alt="Professor">
+
+                    <h4>Ana Silva</h4>
+
+                    <p>Especialista em Inteligência Artificial</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="prof-card text-center">
+
+                    <img src="img/prof2.jpg" alt="Professor">
+
+                    <h4>Carlos Souza</h4>
+
+                    <p>Desenvolvedor Full Stack</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="prof-card text-center">
+
+                    <img src="img/prof3.jpg" alt="Professor">
+
+                    <h4>Mariana Costa</h4>
+
+                    <p>Especialista em Banco de Dados</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- contato -->
+<section id="contato" class="contato">
+
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Entre em Contato
+        </h2>
+
+        <form id="formContato">
+
+            <input
+                type="text"
+                class="form-control mb-3"
+                placeholder="Nome"
+                required
+            >
+
+            <input
+                type="email"
+                class="form-control mb-3"
+                placeholder="E-mail"
+                required
+            >
+
+            <textarea
+                class="form-control mb-3"
+                rows="5"
+                placeholder="Mensagem"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary">
+                Enviar
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- rodapé -->
+<footer>
+
+    <div class="container text-center">
+
+        <h4>Cursos Anna</h4>
+
+        <p>
+            Aprenda hoje e construa seu futuro na tecnologia.
+        </p>
+
+        <p id="dataAtual"></p>
+
+    </div>
+
+</footer>
+
+<!-- JQUERY -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- BOOTSTRAP -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

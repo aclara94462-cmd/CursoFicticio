@@ -1,0 +1,359 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#f5f7fa;
+    color:#1f2937;
+    line-height:1.6;
+}
+
+/*navbar*/
+
+.navbar{
+    background:#1C1917;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+    padding:15px 0;
+}
+.logo{
+    width:45px;
+    margin-right:10px;
+}
+
+.navbar-brand{
+    font-weight:700;
+    font-size:1.3rem;
+}
+
+.nav-link{
+    color:white !important;
+    font-weight:500;
+    margin-left:10px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#F9A8D4 !important;
+}
+
+/*banner*/
+
+.banner{
+    padding-top:130px;
+    padding-bottom:80px;
+    background:linear-gradient(
+        135deg,
+        #1C1917,
+        #9F1239
+    );
+    color:white;
+}
+
+.banner h1{
+    font-size:3.2rem;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.banner p{
+    font-size:1.1rem;
+    margin-bottom:30px;
+}
+
+.btn-banner{
+    background:#E11D48;
+    color:white;
+    font-weight:600;
+    padding:12px 28px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn-banner:hover{
+    transform:translateY(-3px);
+    background:#BE123C;
+    color:white;
+}
+
+/*destaques*/
+
+.destaques{
+    padding:80px 0;
+    background:white;
+}
+
+.destaque-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 20px rgba(0,0,0,.08);
+    transition:.3s;
+    height:100%;
+}
+
+.destaque-card:hover{
+    transform:translateY(-8px);
+}
+
+.destaque-card i{
+    font-size:3rem;
+    color:#9F1239;
+    margin-bottom:20px;
+}
+
+.destaque-card h4{
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+/*cursos*/
+
+#cursos{
+    padding:90px 0;
+}
+
+#cursos h2{
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+#contador{
+    color:#9F1239;
+    font-size:1.1rem;
+    margin-bottom:30px;
+}
+
+.card{
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 6px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.04);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:25px;
+}
+
+.card-title{
+    font-weight:700;
+}
+
+.card .btn{
+    margin-top:10px;
+}
+
+.btn-primary{
+    background:#9F1239;
+    border-color:#9F1239;
+}
+
+.btn-primary:hover{
+    background:#881337;
+    border-color:#881337;
+}
+
+/*sobre*/
+
+.sobre{
+    padding:90px 0;
+    background:#e2e8f0;
+}
+
+#conteudoExtra{
+    max-width:800px;
+    margin:auto;
+}
+
+#conteudoExtra h2{
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+/*professor*/
+
+.professores{
+    padding:90px 0;
+    background:white;
+}
+
+.professores h2{
+    font-weight:800;
+}
+
+.prof-card{
+    background:white;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 4px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.prof-card:hover{
+    transform:translateY(-8px);
+}
+
+.prof-card img{
+    width:140px;
+    height:140px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:20px;
+    border:5px solid #FBCFE8;
+}
+
+.prof-card h4{
+    font-weight:700;
+}
+
+/*contato*/
+
+.contato{
+    padding:90px 0;
+    background:#f8fafc;
+}
+
+.contato h2{
+    font-weight:800;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+.form-control{
+    padding:14px;
+    border-radius:10px;
+}
+
+textarea{
+    resize:none;
+}
+
+/*rodape*/
+
+footer{
+    background:#1C1917;
+    color:white;
+    padding:40px 0;
+}
+
+footer h4{
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+/*topo*/
+
+#btnTopo{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#9F1239;
+    color:white;
+    font-size:20px;
+    display:none;
+    z-index:999;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#btnTopo:hover{
+    transform:scale(1.1);
+}
+
+/*modo escuro*/
+
+.dark-mode{
+    background:#1C1917;
+    color:white;
+}
+
+.dark-mode .destaques,
+.dark-mode .professores,
+.dark-mode .contato{
+    background:#292524;
+}
+
+.dark-mode .sobre{
+    background:#44403C;
+}
+
+.dark-mode .card,
+.dark-mode .prof-card,
+.dark-mode .destaque-card{
+    background:#292524;
+    color:white;
+}
+
+.dark-mode .form-control{
+    background:#1f2937;
+    color:white;
+    border:1px solid #374151;
+}
+
+.dark-mode footer{
+    background:#020617;
+}
+
+.dark-mode .navbar{
+    background:#0C0A09 !important;
+}
+
+/*responsividade*/
+
+@media(max-width:768px){
+
+    .banner{
+        text-align:center;
+        background:linear-gradient(
+            135deg,
+            #9F1239,
+            #E11D48
+    );
+        padding-top:120px;
+    }
+
+    .banner h1{
+        font-size:2rem;
+    }
+
+    .banner p{
+        font-size:1rem;
+    }
+
+    .banner img{
+        margin-top:30px;
+    }
+
+    .destaque-card{
+        margin-bottom:20px;
+    }
+
+    section{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+}
